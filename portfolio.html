@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>DAZN — Content Portfolio Dashboard (Mock)</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  :root{
+    --bg:#0b1622;--card:#13273a;--line:#20384e;--ink:#eaf1f7;--sub:#9fb2c2;--muted:#6f8598;
+    --paid:#E8641E;--free:#2E9BD6;--teal:#27b39a;--ok:#2fbf74;--warn:#f0a637;--watch:#7d93a5;--red:#e0596b;
+  }
+  html,body{background:var(--bg);color:var(--ink);font-family:"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1240px;margin:0 auto;padding:0 20px 60px}
+  .top{display:flex;align-items:center;gap:16px;padding:18px 0;border-bottom:1px solid var(--line);flex-wrap:wrap}
+  .logo{border:1.6px solid var(--ink);border-radius:6px;padding:3px 11px;font-weight:800;letter-spacing:.5px}
+  .top h1{font-size:18px;font-weight:700}
+  .nav{margin-left:auto;display:flex;gap:8px}
+  .nav a{font-size:12px;color:var(--sub);border:1px solid var(--line);border-radius:20px;padding:5px 13px;text-decoration:none}
+  .nav a.on{background:var(--free);color:#06121d;border-color:var(--free);font-weight:700}
+  .lead{color:var(--sub);font-size:13px;line-height:1.7;margin:16px 0 4px}
+  .lead b{color:var(--ink)}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:18px}
+  .q{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  .qh{padding:11px 15px;color:#06121d;display:flex;align-items:center;gap:10px}
+  .qh .n{font-size:14px;font-weight:800}
+  .qh .k{margin-left:auto;font-size:11px;opacity:.85;background:rgba(0,0,0,.18);border-radius:20px;padding:2px 10px;color:#fff}
+  .h-pa{background:var(--paid)} .h-paa{background:#d9711f} .h-fa{background:var(--free)} .h-faa{background:#2f8fc4}
+  .req{font-size:11px;color:var(--sub);padding:8px 15px;border-bottom:1px solid var(--line);line-height:1.5}
+  .req b{color:var(--ink)}
+  table{width:100%;border-collapse:separate;border-spacing:0;font-size:12.5px}
+  td,th{padding:7px 14px;border-bottom:1px solid #172c3f;vertical-align:middle}
+  tr:last-child td{border-bottom:none}
+  th{color:var(--muted);font-weight:700;text-align:left;font-size:10.5px}
+  .rk{color:var(--muted);font-weight:800;width:20px}
+  .nm{color:var(--ink);font-weight:600}
+  .dazn{display:inline-block;font-size:8.5px;font-weight:800;background:#0e2f4d;color:#8fd0f5;border:1px solid #2b6690;border-radius:4px;padding:0 5px;margin-right:5px;vertical-align:1px}
+  .val{text-align:right;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .wow{text-align:right;font-size:10.5px;font-weight:700}
+  .up{color:var(--ok)} .down{color:var(--red)}
+  .badge{display:inline-block;font-size:10px;font-weight:700;border-radius:20px;padding:2px 9px}
+  .b-ok{background:rgba(47,191,116,.15);color:var(--ok)} .b-warn{background:rgba(240,166,55,.16);color:var(--warn)} .b-watch{background:rgba(125,147,165,.16);color:var(--watch)}
+  .note{color:var(--muted);font-size:11px;line-height:1.7;margin-top:26px;border-top:1px solid var(--line);padding-top:14px}
+  @media(max-width:900px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <span class="logo">DAZN</span>
+    <h1>コンテンツポートフォリオ ダッシュボード</h1>
+    <div class="nav"><a href="index.html">WAU 統合</a><a href="portfolio.html" class="on">コンテンツ</a></div>
+  </div>
+  <p class="lead">各コンテンツを4象限の<b>役割</b>に紐づけ、その象限の<b>要件</b>を満たせているかを<b>KPI</b>で実測。役割ごとに貢献の大きい順で管理し、要件未達のコンテンツを次企画へつなぐ。<b style="color:#8fd0f5">DAZN</b>＝自社コンテンツ。</p>
+
+  <div class="grid">
+    <div class="q">
+      <div class="qh h-pa"><span class="n">有料 × 獲得</span><span class="k">KPI：有料新規獲得数/週（降順）</span></div>
+      <div class="req"><b>要件：</b>コア層の熱狂度が高いキラー／観戦を超える視聴体験・希少性・専門性</div>
+      <table>
+        <tr><td class="rk">1</td><td class="nm"><span class="dazn">DAZN</span>明治安田J1リーグ</td><td class="val">41,200</td><td class="wow up">▲2%</td><td><span class="badge b-ok">順調</span></td></tr>
+        <tr><td class="rk">2</td><td class="nm"><span class="dazn">DAZN</span>FIFA W杯2026</td><td class="val">82,000</td><td class="wow up">▲9%</td><td><span class="badge b-ok">順調</span></td></tr>
+        <tr><td class="rk">3</td><td class="nm">AFCアジア最終予選</td><td class="val">28,500</td><td class="wow up">▲12%</td><td><span class="badge b-ok">順調</span></td></tr>
+        <tr><td class="rk">4</td><td class="nm">DAZN BOXING</td><td class="val">14,300</td><td class="wow up">▲8%</td><td><span class="badge b-ok">順調</span></td></tr>
+        <tr><td class="rk">5</td><td class="nm">ラ・リーガ</td><td class="val">9,800</td><td class="wow down">▼1%</td><td><span class="badge b-watch">注意</span></td></tr>
+      </table>
+    </div>
+    <div class="q">
+      <div class="qh h-paa"><span class="n">有料 × アクティブ化</span><span class="k">KPI：4週連続アクティブ率（降順）</span></div>
+      <div class="req"><b>要件：</b>定期・同一周期で更新／連続視聴のストーリー性／解像度を高める／高い専門性</div>
+      <table>
+        <tr><td class="rk">1</td><td class="nm"><span class="dazn">DAZN</span>内田篤人のFOOTBALL TIME</td><td class="val">41%</td><td class="wow up">▲1.4pt</td><td><span class="badge b-warn">要改善</span></td></tr>
+        <tr><td class="rk">2</td><td class="nm"><span class="dazn">DAZN</span>Jリーグ全試合ハイライト</td><td class="val">38%</td><td class="wow up">▲0.6pt</td><td><span class="badge b-ok">順調</span></td></tr>
+        <tr><td class="rk">3</td><td class="nm">JZONE（複数試合同時）</td><td class="val">35%</td><td class="wow up">▲0.5pt</td><td><span class="badge b-ok">順調</span></td></tr>
+        <tr><td class="rk">4</td><td class="nm">毎節ダイジェスト</td><td class="val">33%</td><td class="wow up">▲0.4pt</td><td><span class="badge b-ok">順調</span></td></tr>
+        <tr><td class="rk">5</td><td class="nm">ラ・リーガ ハイライト</td><td class="val">29%</td><td class="wow up">▲0.3pt</td><td><span class="badge b-ok">順調</span></td></tr>
+      </table>
+    </div>
+    <div class="q">
+      <div class="qh h-fa"><span class="n">無料 × 獲得</span><span class="k">KPI：無料新規登録数/週（降順）</span></div>
+      <div class="req"><b>要件：</b>ライト層も熱狂するキラー／とっつきやすさ／競技以外の会員化動機／拡散性・話題性</div>
+      <table>
+        <tr><td class="rk">1</td><td class="nm"><span class="dazn">DAZN</span>FIFA W杯 日本戦 無料</td><td class="val">148,000</td><td class="wow up">▲22%</td><td><span class="badge b-ok">順調</span></td></tr>
+        <tr><td class="rk">2</td><td class="nm"><span class="dazn">DAZN</span>やべっちスタジアム（全無料）</td><td class="val">36,000</td><td class="wow up">▲6%</td><td><span class="badge b-ok">順調</span></td></tr>
+        <tr><td class="rk">3</td><td class="nm">SNS切り抜き／ハイライト拡散</td><td class="val">16,000</td><td class="wow down">▼1.4%</td><td><span class="badge b-ok">順調</span></td></tr>
+        <tr><td class="rk">4</td><td class="nm">代表戦 無料ハイライト</td><td class="val">7,400</td><td class="wow up">▲3%</td><td><span class="badge b-watch">注意</span></td></tr>
+        <tr><td class="rk">5</td><td class="nm">BreakingDown（切り抜き流入）</td><td class="val">6,200</td><td class="wow up">▲5%</td><td><span class="badge b-ok">順調</span></td></tr>
+      </table>
+    </div>
+    <div class="q">
+      <div class="qh h-faa"><span class="n">無料 × アクティブ化</span><span class="k">KPI：4週連続アクティブ率（降順）</span></div>
+      <div class="req"><b>要件：</b>定期更新／連続視聴ストーリー性／間口の広さ／クレカ登録・有料化の期待値醸成</div>
+      <table>
+        <tr><td class="rk">1</td><td class="nm"><span class="dazn">DAZN</span>見逃しゴール集（無料）</td><td class="val">36%</td><td class="wow up">▲1.8pt</td><td><span class="badge b-ok">順調</span></td></tr>
+        <tr><td class="rk">2</td><td class="nm"><span class="dazn">DAZN</span>やべっちスタジアム×FanZone</td><td class="val">34%</td><td class="wow up">▲1.2pt</td><td><span class="badge b-warn">要改善</span></td></tr>
+        <tr><td class="rk">3</td><td class="nm">やべすた リサーチ！／フォーカス！</td><td class="val">31%</td><td class="wow up">▲0.9pt</td><td><span class="badge b-ok">順調</span></td></tr>
+        <tr><td class="rk">4</td><td class="nm">成績ニュース／プッシュ通知</td><td class="val">24%</td><td class="wow up">▲0.4pt</td><td><span class="badge b-warn">要改善</span></td></tr>
+        <tr><td class="rk">5</td><td class="nm">見逃し配信（無料枠）</td><td class="val">21%</td><td class="wow up">▲0.3pt</td><td><span class="badge b-watch">注意</span></td></tr>
+      </table>
+    </div>
+  </div>
+
+  <p class="note">※ 提案デモ用サンプル（仮データ）。DAZNの実数値ではありません。獲得＝該当コンテンツ経由の新規獲得/登録数の降順、アクティブ化＝連続アクティブ率の降順。<b style="color:#8fd0f5">DAZN</b>バッジ＝自社コンテンツ、他は外部ベンチマーク。リテンションはマーケ／結果指標のため本ボードでは扱わず、獲得・アクティブ化の2軸で管理。</p>
+</div>
+</body>
+</html>
